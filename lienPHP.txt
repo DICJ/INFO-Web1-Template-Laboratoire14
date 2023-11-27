@@ -1,1 +1,1 @@
-http://www.dicj.info/introweb/testdebug/debug.php
+https://dicjlinux01.cegepjonquiere.ca/formdebug/debug.php

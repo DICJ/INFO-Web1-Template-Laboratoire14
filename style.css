@@ -59,11 +59,6 @@
     padding: 7px;
     outline: none;
 }
-.form-style-2 .txt:focus,
-.form-style-2 .petit-txt:focus, 
-.form-style-2 .select:focus{
-    border: 1px solid #0C0;  /* mettre un couleur sur le focus */
-}
 
 .form-style-2 input[type=reset],
 .form-style-2 input[type=submit],
